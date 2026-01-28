@@ -2,10 +2,7 @@
     margin: 0;
     
 }
-h1 {
-    text-align: center;
-}
-.login {
+.authentication {
     background-image: url(./img/login-bg.jpg);
     background-size: cover;
     background-position: center;
@@ -16,8 +13,6 @@ h1 {
     height: 95vh;
     display: flex;
     align-items: center;
-   
-
 }
 form {
     width: 30vw;
@@ -34,6 +29,11 @@ form {
 form:hover{
     background-color: rgba(239, 235, 235, 0.8); 
 }
+
+h2 {
+    margin: 2.1rem auto;
+}
+
 input, label {
     display: block;
     width: 20rem;
@@ -46,12 +46,13 @@ input {
     text-align: center;
 }
 .Username {
-    margin-top: 3rem;
+    margin-top: 1rem;
 }
 .Password {
     margin-top: 3rem;
+    
 }
-.login-btn {
+.authentication-btn {
     margin-top: 3rem;
     width: 20rem;
     height: 2rem;
@@ -61,10 +62,35 @@ input {
     border: none;
     border-radius: 5px;
 }
-.login-btn:hover{
+.authentication-btn:hover{
     border: 2px solid aliceblue;
     font-size: 1rem;
 }
+
+.register {
+    margin: 1.5rem auto;
+}
+.authentication-link {
+    margin-inline-start: 0.2rem;
+    color: rgb(221, 132, 17);
+}
+h3 {
+    margin-bottom: 2rem;
+}
+
+/* Register css */
+.register-forms-ele {
+    margin: 1.3rem;
+}
+.register-btn {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+
+
+
+
 
 /* dashboard css */
 nav {
@@ -75,7 +101,7 @@ nav {
     align-items: center;
     justify-content: end;
 }
-a {
+.logout {
     text-decoration: none;
     font-size: 1.3rem;
     color: aliceblue;
@@ -83,7 +109,7 @@ a {
     padding: 10px;
     border-radius: 5px;
 }
-a:hover{
+.logout:hover{
     border: 2px solid aliceblue;
 }
 .logout{
